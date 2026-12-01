@@ -4,6 +4,7 @@
 
 # Virtual environments
 .venv/
+.python-runtime/
 venv/
 env/
 

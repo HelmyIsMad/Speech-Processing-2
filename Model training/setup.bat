@@ -16,18 +16,19 @@ if not exist requirements.txt (
   goto :fail
 )
 
-if not exist venv\Scripts\python.exe %PY% -m venv venv
+set "VENV=..\.venv"
+if not exist "%VENV%\Scripts\python.exe" %PY% -m venv "%VENV%"
 if errorlevel 1 goto :fail
 
-venv\Scripts\python.exe -m pip install --upgrade pip
+"%VENV%\Scripts\python.exe" -m pip install --upgrade pip
 if errorlevel 1 goto :fail
-venv\Scripts\python.exe -m pip install -r requirements.txt
+"%VENV%\Scripts\python.exe" -m pip install -r requirements.txt
 if errorlevel 1 goto :fail
 
 echo.
 echo Installation finished.
-echo   Web app:  venv\Scripts\python app.py
-echo   One file: venv\Scripts\python predict.py voice.wav
+echo   Web app:  ..\.venv\Scripts\python app.py
+echo   One file: ..\.venv\Scripts\python predict.py voice.wav
 pause
 exit /b 0
 
