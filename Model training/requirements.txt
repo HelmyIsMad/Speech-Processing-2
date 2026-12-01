@@ -1,0 +1,24 @@
+# Data and model (5.Model.ipynb)
+numpy
+pandas
+scikit-learn==1.9.1   # must match to load speaker_model.joblib
+joblib
+
+# Audio (notebooks 1-4)
+torch==2.11.0
+torchaudio==2.11.0
+soundfile
+librosa>=0.10
+noisereduce
+audiomentations>=0.40
+
+# Plots, progress bars, notebooks
+matplotlib
+tqdm
+jupyter
+
+# Dataset download from Kaggle (1.Dataset_Details.ipynb)
+kaggle
+
+# Web interface (app.py)
+gradio
