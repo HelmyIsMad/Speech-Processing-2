@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+torch>=2.2
+jupyter>=1.0
+nbclient>=0.10
+nbformat>=5.10
+tqdm>=4.66
+
+# Optional: only needed to rebuild features from the raw WAV dataset.
+# torchaudio>=2.2
+# soundfile>=0.12
+# noisereduce>=3.0
+# audiomentations>=0.40
+# kaggle>=1.6
